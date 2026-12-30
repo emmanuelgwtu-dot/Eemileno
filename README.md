@@ -123,3 +123,6 @@ GitHub: https://github.com/emmanuelgwtu-dot
 ---
 
 If you find this project interesting, feel free to explore the code and contribute!
+## 🖥️ Application Preview
+
+![Eemileno Desktop Interface](screenshots/eemileno-interface.webp)
